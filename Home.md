@@ -1,0 +1,1 @@
+Welcome to the flexmetr wiki! See sections in the right menu.
